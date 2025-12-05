@@ -1,0 +1,8 @@
+{
+  "name": "DriverPro - 運將幫手",
+  "description": "A professional driver application focused on high contrast, net profit visibility, and streamlined operations.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
